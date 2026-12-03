@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug aoc",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/Day3/main",
+      "args": ["${workspaceFolder}/Day3/aoc3_input.txt"],
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "preLaunchTask": "build"
+    }
+  ]
+}
