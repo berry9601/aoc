@@ -5,8 +5,8 @@
       "name": "Debug aoc",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/Day4/main",
-      "args": ["${workspaceFolder}/Day4/aoc4_input.txt"],
+      "program": "${workspaceFolder}/Day5/main",
+      "args": ["${workspaceFolder}/Day5/aoc5_input.txt"], 
       "cwd": "${workspaceFolder}",
       "MIMode": "gdb",
       "preLaunchTask": "build"

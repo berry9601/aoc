@@ -6,7 +6,7 @@
       "label": "build",
       "type": "shell",
       "command": "g++",
-      "args": ["-g", "-std=c++17", "${workspaceFolder}/Day4/aoc4.cpp", "-o", "${workspaceFolder}/Day4/main"],
+      "args": ["-g", "-std=c++20", "${workspaceFolder}/Day5/aoc5.cpp", "-o", "${workspaceFolder}/Day5/main"],
       "group": { "kind": "build", "isDefault": true }
     }
   ]
